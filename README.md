@@ -22,3 +22,4 @@ bash <(curl -s "https://raw.githubusercontent.com/nkakeephub/mtproto-proxy/main/
     sudo docker ps
 
 В ответе мы должны увидеть STATUS UP
+https://t.me/proxy?server=31.56.117.141&port=9443&secret=eea8b01261a6353f43351f10e51522a9
